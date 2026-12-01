@@ -146,7 +146,7 @@
   "disable_replacement_formula": null,
   "disable_replacement_cask": null,
   "disable_args": null,
-  "tap_git_head": "fa7d4ca573e287c03bbfb8efa1b80b88c51e3c0c",
+  "tap_git_head": "0c0549b3db3518711a9fbe0f23b7f5b0378c42f1",
   "languages": [],
   "ruby_source_path": "Casks/emacs-app-good.rb",
   "ruby_source_checksum": {
