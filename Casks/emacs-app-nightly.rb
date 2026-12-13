@@ -5,16 +5,16 @@ cask 'emacs-app-nightly' do
   desc 'GNU Emacs text editor (nightly build)'
   homepage 'https://github.com/jimeh/emacs-builds'
 
-  version '2026-12-10.ded982d.master'
+  version '2026-12-13.5843ba8.master'
 
   on_arm do
-    sha256 '5b508980e4bc8fb6c424323defaf764ee4c7a1f7f66e9765804e3f6198826b63'
-    url 'https://github.com/jimeh/emacs-builds/releases/download/Emacs.2026-12-10.ded982d.master/Emacs.2026-12-10.ded982d.master.macOS-11.arm64.dmg'
+    sha256 '71120ed69d0fe00ca20483de51fa77ded1c0151bbf97c974d1a19ff89c8a1fd4'
+    url 'https://github.com/jimeh/emacs-builds/releases/download/Emacs.2026-12-13.5843ba8.master/Emacs.2026-12-13.5843ba8.master.macOS-11.arm64.dmg'
     depends_on macos: :big_sur
   end
   on_intel do
-    sha256 '38abfe3c790cc3f5fbbbee284fe5fc0c0a393de02ab05f3c4bf35933264fab0d'
-    url 'https://github.com/jimeh/emacs-builds/releases/download/Emacs.2026-12-10.ded982d.master/Emacs.2026-12-10.ded982d.master.macOS-11.x86_64.dmg'
+    sha256 'b48f186c8fc43a31912928bb80eb64d0f99c36cbd6e1e0b2cb06a1c5b0183c7f'
+    url 'https://github.com/jimeh/emacs-builds/releases/download/Emacs.2026-12-13.5843ba8.master/Emacs.2026-12-13.5843ba8.master.macOS-11.x86_64.dmg'
     depends_on macos: :big_sur
   end
 
