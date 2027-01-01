@@ -5,17 +5,17 @@ cask 'emacs-app' do
   desc 'GNU Emacs text editor'
   homepage 'https://github.com/jimeh/emacs-builds'
 
-  version '31.1'
+  version '31.1-1'
 
   on_arm do
-    sha256 '41d118033eb766f14f853c2cdbce7a27cfed99fe244c7d9c9552a8dc22508480'
-    url 'https://github.com/jimeh/emacs-builds/releases/download/Emacs-31.1/Emacs.2026-08-24.a360712.emacs-31-1.macOS-11.arm64.dmg'
-    depends_on macos: :big_sur
+    sha256 '8c3c55f337905bdcf7ae35b0845785f4d3737db9e333b3ebf2e8b7a280e56c61'
+    url 'https://github.com/jimeh/emacs-builds/releases/download/Emacs-31.1-1/Emacs.2026-08-24.a360712.emacs-31-1-1.macOS-12.arm64.dmg'
+    depends_on macos: :monterey
   end
   on_intel do
-    sha256 '83fb3864548eea3803dff2081d9736fbad57e14feb3df1ce5f158bd7834eb028'
-    url 'https://github.com/jimeh/emacs-builds/releases/download/Emacs-31.1/Emacs.2026-08-24.a360712.emacs-31-1.macOS-11.x86_64.dmg'
-    depends_on macos: :big_sur
+    sha256 '647626f35d3519eaa0bb6032ccdd9cd4888be19dd07d00b3bb13f800f1ae39bc'
+    url 'https://github.com/jimeh/emacs-builds/releases/download/Emacs-31.1-1/Emacs.2026-08-24.a360712.emacs-31-1-1.macOS-12.x86_64.dmg'
+    depends_on macos: :monterey
   end
 
   livecheck do
