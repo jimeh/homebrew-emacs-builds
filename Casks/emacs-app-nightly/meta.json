@@ -8,9 +8,9 @@
   ],
   "desc": "GNU Emacs text editor (nightly build)",
   "homepage": "https://github.com/jimeh/emacs-builds",
-  "url": "https://github.com/jimeh/emacs-builds/releases/download/Emacs.2026-12-29.c708451.master/Emacs.2026-12-29.c708451.master.macOS-11.arm64.dmg",
+  "url": "https://github.com/jimeh/emacs-builds/releases/download/Emacs.2026-12-31.1bf7f71.master/Emacs.2026-12-31.1bf7f71.master.macOS-12.arm64.dmg",
   "url_specs": {},
-  "version": "2026-12-29.c708451.master",
+  "version": "2026-12-31.1bf7f71.master",
   "autobump": true,
   "no_autobump_message": null,
   "skip_livecheck": false,
@@ -21,7 +21,7 @@
   "pinned": false,
   "pinned_version": null,
   "outdated": false,
-  "sha256": "cdfc8b47241a0c91e93943d79123f77efa5f16b6f526572e02c5e50b264d0316",
+  "sha256": "fe1a9c5aa3344a8e4d2eac4423824e3753373ec7144c0c19aa8e108fa6f07992",
   "artifacts": [
     {
       "app": [
@@ -112,7 +112,7 @@
   "depends_on": {
     "macos": {
       ">=": [
-        "11"
+        "12"
       ]
     }
   },
@@ -146,10 +146,10 @@
   "disable_replacement_formula": null,
   "disable_replacement_cask": null,
   "disable_args": null,
-  "tap_git_head": "17dc79debfb3a1e71add5f5c3ba3daeea1bb3faa",
+  "tap_git_head": "ab1dbff0d8e9b5f619f902555c0be529a27bf686",
   "languages": [],
   "ruby_source_path": "Casks/emacs-app-nightly.rb",
   "ruby_source_checksum": {
-    "sha256": "d2c738b71cf57f10b9918c0182cebb6c2f87e08dc3db8395ef305a2198336a9f"
+    "sha256": "8403346f6538a8cfef4b7be5b7f1dd8b263d8c5e017e9fa10d825805ec92729e"
   }
 }
