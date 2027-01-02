@@ -37,16 +37,13 @@ The following Homebrew Casks are provided by this Homebrew Tap:
   ```
   brew install jimeh/emacs-builds/emacs-app-nightly
   ```
-- `emacs-app-good` — Latest "known good" nightly build of Emacs, as tracked by
-  [jimeh/emacs-builds#7](https://github.com/jimeh/emacs-builds/issues/7):
-  ```
-  brew install jimeh/emacs-builds/emacs-app-good
-  ```
 
 ### Deprecated
 
 The following Casks are deprecated, and no longer updated:
 
+- `emacs-app-good` — Known good nightly builds of Emacs. It will be disabled on
+  2027-04-01, use `emacs-app-monthly` or `emacs-app-nightly` instead.
 - `emacs-app-nightly-28` — Nightly builds of Emacs' `emacs-28` branch.
 - `emacs-app-nightly-29` — Nightly builds of Emacs' `emacs-29` branch.
 
