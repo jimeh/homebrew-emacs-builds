@@ -134,22 +134,27 @@
   "container": null,
   "rename": [],
   "auto_updates": null,
-  "deprecated": false,
+  "deprecated": true,
   "deprecation_date": null,
-  "deprecation_reason": null,
+  "deprecation_reason": "is no longer updated",
   "deprecation_replacement_formula": null,
-  "deprecation_replacement_cask": null,
+  "deprecation_replacement_cask": "jimeh/emacs-builds/emacs-app-monthly",
   "deprecate_args": null,
   "disabled": false,
-  "disable_date": null,
+  "disable_date": "2027-04-01",
   "disable_reason": null,
   "disable_replacement_formula": null,
   "disable_replacement_cask": null,
-  "disable_args": null,
-  "tap_git_head": "3edeab0775a68bcb09c8365d90d594fd46ef9405",
+  "disable_args": {
+    "date": "2027-04-01",
+    "because": "is no longer updated",
+    "replacement_formula": null,
+    "replacement_cask": "jimeh/emacs-builds/emacs-app-monthly"
+  },
+  "tap_git_head": "9656b4c9c26d8bbbc1e9e2a05ac9608e44865fdb",
   "languages": [],
   "ruby_source_path": "Casks/emacs-app-good.rb",
   "ruby_source_checksum": {
-    "sha256": "f92f429901e6e27ca21a728d1946b0580b30dd16de74a0d27b365e6d7f3f805d"
+    "sha256": "7df6be8cadc2be70169cd7db8d50b59808bcfb6be284385f9e3fc18a7803f4dc"
   }
 }
