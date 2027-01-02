@@ -18,13 +18,11 @@ cask 'emacs-app-good' do
     depends_on macos: :big_sur
   end
 
-  livecheck do
-    url 'https://github.com/jimeh/emacs-builds/issues/7'
-    strategy :page_match do |page|
-      page.scan(%r{href=.*?https://github\.com/jimeh/emacs-builds/releases/tag/Emacs\.(\d{4}-\d{2}-\d{2}\.\w+\.master)}i)
-          .map { |match| match&.first }
-    end
-  end
+  # A future disable date also marks the cask as deprecated until then. Once it is
+  # disabled, `brew upgrade` tells existing users about the replacement.
+  disable! date: '2027-04-01',
+           because: 'is no longer updated',
+           replacement_cask: 'jimeh/emacs-builds/emacs-app-monthly'
 
   conflicts_with(
     cask: %w[
